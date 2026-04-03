@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parch.ai - AI Puzzle Platformer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="gameHeader">
+            <h1>Parch.ai</h1>
+            <p>An AI Puzzle Platformer</p>
+            <div id="controls">
+                <h3>Controls:</h3>
+                <p>WASD/Arrow Keys: Move</p>
+                <p>Space: Jump</p>
+                <p>E: Interact with shadows</p>
+                <p>R: Reset level</p>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="gameInfo">
+            <div id="levelInfo">Level: 1 | Shadows: 0/3</div>
+            <div id="aiStatus">AI Status: Analyzing...</div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
